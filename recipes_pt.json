@@ -1,62 +1,86 @@
 [
   {
-    "title": "Massa Aglio e Olio (Itália)",
-    "ingredients": "200 gramas de espaguete ou outro tipo de massa,\n4-5 dentes de alho (fatiados finamente),\n4 colheres de sopa de azeite de oliva,\n1/2 colher de chá de flocos de pimenta seca (opcional),\nsal e pimenta do reino a gosto,\numa pequena quantidade de salsa fresca picada (opcional).",
-    "instructions": "1. Cozinhe a massa em água salgada até ficar al dente. Reserve cerca de 1/2 xícara da água do cozimento da massa.\n2. Enquanto a massa cozinha, aqueça o azeite em uma frigideira grande em fogo médio-baixo.\n3. Adicione as fatias de alho, refogue lentamente até ficarem perfumadas e ligeiramente douradas. Não queime.\n4. Adicione os flocos de pimenta seca (se usar), mexa brevemente.\n5. Adicione a massa escorrida à frigideira. Misture bem com o tempero.\n6. Adicione um pouco da água do cozimento da massa se estiver muito seco, mexa até que o molho cubra bem a massa.\n7. Tempere com sal e pimenta do reino. Misture bem.\n8. Sirva imediatamente com um pouco de salsa picada (se usar).",
+    "title": "Pasta Aglio e Olio (Itália)",
+    "ingredients": "200 gramas de espaguete ou outro tipo de massa,\n4-5 dentes de alho (fatiados finamente),\n4 colheres de sopa de azeite de oliva,\n1/2 colher de chá de flocos de pimenta seca (opcional),\nsal e pimenta-do-reino a gosto,\numa pequena quantidade de salsa fresca picada (opcional).",
+    "instructions": "1. Ferva a massa em água salgada até ficar al dente. Reserve cerca de 1/2 xícara da água do cozimento.\n2. Enquanto espera a massa cozinhar, aqueça o azeite em uma frigideira grande em fogo médio-baixo.\n3. Adicione o alho fatiado, refogue lentamente até perfumar e dourar levemente. Não queime.\n4. Adicione os flocos de pimenta seca (se usar), mexa brevemente.\n5. Adicione a massa escorrida à frigideira. Misture bem com os temperos.\n6. Adicione um pouco da água do cozimento se estiver muito seca, mexa até o molho cobrir bem a massa.\n7. Tempere com sal e pimenta-do-reino. Mexa bem.\n8. Sirva imediatamente com uma pitada de salsa picada (se usar).",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pasta_aglio_e_olio.jpg"
   },
   {
     "title": "Dal Tadka (Índia)",
-    "ingredients": "1 xícara de lentilha amarela (moong dal ou toor dal),\n1 cebola média (finamente picada),\n1 tomate médio (picado),\n2 dentes de alho (picados),\n1 pedaço de gengibre de 2-3 cm (ralado ou finamente picado),\n1-2 pimentas verdes (opcional, cortadas ao meio),\n1/2 colher de chá de sementes de cominho,\n1/4 colher de chá de açafrão em pó,\nsal a gosto,\n2 colheres de sopa de óleo vegetal ou ghee (manteiga clarificada, certifique-se de que é halal),\n2-3 xícaras de água,\numa pitada de coentro fresco (para guarnecer, opcional).",
-    "instructions": "1. Lave as lentilhas completamente em água corrente até que a água esteja clara. Cozinhe as lentilhas com 2-3 xícaras de água e um pouco de açafrão em pó até ficarem macias e desfeitas. Reserve.\n2. Em uma frigideira separada, aqueça o óleo vegetal ou ghee em fogo médio.\n3. Adicione as sementes de cominho, cozinhe até ficarem perfumadas e estalarem.\n4. Adicione a cebola picada, refogue até ficar transparente e perfumada.\n5. Adicione o gengibre e o alho picados, refogue brevemente até ficarem perfumados.\n6. Adicione o tomate picado e as pimentas verdes (se usar), cozinhe até que os tomates estejam macios e desfeitos.\n7. Despeje este refogado nas lentilhas cozidas. Misture bem.\n8. Cozinhe novamente por 5-7 minutos para que o tempero seja totalmente absorvido. Se estiver muito espesso, você pode adicionar um pouco de água quente.\n9. Ajuste o tempero com sal. Sirva quente com arroz branco ou pão.",
+    "ingredients": "1 xícara de lentilhas amarelas (moong dal ou toor dal),\n1 cebola média (picada finamente),\n1 tomate médio (picado),\n2 dentes de alho (picados),\n2,5 cm de gengibre (ralado ou picado finamente),\n1-2 pimentas verdes (opcional, cortadas ao meio),\n1/2 colher de chá de sementes de cominho,\n1/4 colher de chá de cúrcuma em pó,\nsal a gosto,\n2 colheres de sopa de óleo vegetal ou ghee,\n2-3 xícaras de água,\numa pitada de coentro fresco (para decorar, opcional).",
+    "instructions": "1. Lave bem as lentilhas em água corrente. Ferva as lentilhas com 2-3 xícaras de água e um pouco de cúrcuma até ficarem macias e desmancharem. Reserve.\n2. Em uma panela separada, aqueça o óleo vegetal ou ghee em fogo médio.\n3. Adicione as sementes de cominho, cozinhe até perfumar e estalar.\n4. Adicione a cebola picada, refogue até ficar transparente e perfumada.\n5. Adicione o gengibre e o alho picados, refogue brevemente até perfumar.\n6. Adicione o tomate picado e as pimentas verdes (se usar), cozinhe até os tomates ficarem macios e desmancharem.\n7. Despeje este tempero refogado nas lentilhas cozidas. Misture bem.\n8. Cozinhe novamente por 5-7 minutos para o tempero absorver completamente. Se estiver muito grosso, adicione um pouco de água quente.\n9. Ajuste o tempero com sal. Sirva quente com arroz branco ou pão.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/dal_tadka.jpg"
   },
   {
     "title": "Quesadillas de Queijo (México)",
-    "ingredients": "2 tortilhas de trigo médias,\n1 xícara de queijo ralado (cheddar, mussarela ou mistura, certifique-se de que o queijo é halal),\n1 colher de chá de óleo vegetal ou um pouco de manteiga.",
-    "instructions": "1. Aqueça uma frigideira plana ou antiaderente em fogo médio.\n2. Unte levemente a frigideira com um pouco de óleo ou manteiga.\n3. Coloque uma tortilha na frigideira.\n4. Polvilhe o queijo ralado uniformemente sobre toda a superfície da tortilha.\n5. Coloque a segunda tortilha sobre o queijo, ou dobre a primeira tortilha ao meio se estiver usando apenas uma.\n6. Cozinhe por 2-3 minutos de cada lado, ou até que o queijo derreta e a tortilha esteja dourada e crocante. Se dobrada, vire e cozinhe o outro lado.\n7. Retire da frigideira, corte em várias partes (por exemplo, triângulos).\n8. Sirva quente, opcionalmente com molho salsa ou guacamole.",
+    "ingredients": "2 tortilhas de trigo médias,\n1 xícara de queijo ralado,\n1 colher de chá de óleo vegetal ou um pouco de manteiga.",
+    "instructions": "1. Aqueça uma frigideira plana ou antiaderente em fogo médio.\n2. Unte levemente a frigideira com um pouco de óleo ou manteiga.\n3. Coloque uma tortilha na frigideira.\n4. Polvilhe o queijo ralado uniformemente sobre toda a superfície da tortilha.\n5. Coloque a segunda tortilha sobre o queijo, ou dobre a primeira tortilha ao meio se usar apenas uma.\n6. Cozinhe por 2-3 minutos de cada lado, ou até o queijo derreter e a tortilha ficar dourada e crocante. Se estiver dobrada, vire e cozinhe o outro lado.\n7. Retire da frigideira, corte em vários pedaços (por exemplo, triângulos).\n8. Sirva quente, opcionalmente com salsa ou guacamole.",
     "imageUrl":"https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/quesadillas_keju.jpg"
   },
   {
     "title": "Sopa de Tomate Simples (Europa)",
-    "ingredients": "500 gramas de tomates frescos (em cubos) ou 1 lata de tomates picados (aprox. 400g),\n1 cebola média (picada),\n2 dentes de alho (finamente picados),\n2 xícaras de caldo de legumes (certifique-se de que é halal e livre de produtos animais se quiser uma opção vegana),\n2 colheres de sopa de azeite de oliva,\n1 colher de chá de açúcar (para equilibrar a acidez do tomate),\nsal e pimenta do reino a gosto,\nfolhas de manjericão fresco para guarnecer (opcional).",
-    "instructions": "1. Aqueça o azeite em uma panela média em fogo médio.\n2. Adicione a cebola picada, refogue até ficar macia e translúcida, cerca de 5-7 minutos.\n3. Adicione o alho finamente picado, refogue brevemente até ficar perfumado (cerca de 1 minuto), não queime.\n4. Adicione os tomates em cubos (frescos ou enlatados) à panela. Misture bem.\n5. Despeje o caldo de legumes. Adicione o açúcar, sal e pimenta do reino.\n6. Leve para ferver, depois reduza o fogo e cozinhe em fogo brando por 15-20 minutos para que todos os sabores se misturem.\n7. Se quiser uma sopa mais cremosa, bata a sopa usando um liquidificador de imersão ou liquidificador comum até atingir a consistência desejada. Coe se não quiser sementes ou peles de tomate.\n8. Sirva a sopa de tomate quente com um pouco de folhas de manjericão fresco (se usar) ou pão torrado.",
+    "ingredients": "500 gramas de tomates frescos (em cubos) ou 1 lata de tomates em cubos (aprox. 400g),\n1 cebola média (picada),\n2 dentes de alho (picados finamente),\n2 xícaras de caldo de legumes,\n2 colheres de sopa de azeite de oliva,\n1 colher de chá de açúcar (para equilibrar a acidez do tomate),\nsal e pimenta-do-reino a gosto,\nfolhas de manjericão fresco para decorar (opcional).",
+    "instructions": "1. Aqueça o azeite em uma panela média em fogo médio.\n2. Adicione a cebola picada, refogue até amolecer e ficar translúcida, cerca de 5-7 minutos.\n3. Adicione o alho picado finamente, refogue brevemente até perfumar (cerca de 1 minuto), não queime.\n4. Adicione os tomates em cubos (frescos ou enlatados) à panela. Mexa bem.\n5. Despeje o caldo de legumes. Adicione o açúcar, o sal e a pimenta-do-reino.\n6. Leve à fervura, depois reduza o fogo e cozinhe lentamente por 15-20 minutos para todos os sabores se misturarem.\n7. Se quiser uma sopa mais cremosa, bata a sopa com um mixer de mão ou liquidificador até atingir a consistência desejada. Coe se não quiser sementes ou cascas de tomate.\n8. Sirva a sopa de tomate quente com uma pitada de folhas de manjericão fresco (se usar) ou pão torrado.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_tomat.jpg"
   },
   {
     "title": "Shakshuka (Ovos Escalfados do Oriente Médio)",
-    "ingredients": "2 ovos,\n1 colher de sopa de azeite de oliva,\n1/2 cebola picada,\n1 dente de alho picado,\n1/2 pimentão picado,\n2 tomates picados (ou 1/2 xícara de tomates enlatados),\nsal e pimenta a gosto,\numa pitada de páprica em pó ou cominho (opcional),\nsalsa fresca (opcional).",
-    "instructions": "1. Aqueça o azeite em uma frigideira em fogo médio.\n2. Refogue a cebola e o alho até ficarem macios.\n3. Adicione o pimentão, cozinhe até ficar macio.\n4. Adicione os tomates, páprica/cominho, sal e pimenta. Cozinhe por 5–7 minutos.\n5. Faça pequenas depressões e quebre os ovos nelas.\n6. Tampe e cozinhe até que os ovos estejam prontos a seu gosto.\n7. Polvilhe com salsa e sirva com pão.",
+    "ingredients": "2 ovos,\n1 colher de sopa de azeite de oliva,\n1/2 cebola picada,\n1 dente de alho picado,\n1/2 pimentão picado,\n2 tomates picados (ou 1/2 xícara de tomates enlatados),\nsal e pimenta a gosto,\numa pitada de páprica ou cominho (opcional),\nsalsa fresca (opcional).",
+    "instructions": "1. Aqueça o azeite em uma frigideira em fogo médio.\n2. Refogue a cebola e o alho até amolecerem.\n3. Adicione o pimentão, cozinhe até amolecer.\n4. Adicione os tomates, páprica/cominho, sal e pimenta. Cozinhe por 5–7 minutos.\n5. Faça pequenas covas e quebre os ovos nelas.\n6. Tampe e cozinhe até os ovos ficarem no ponto desejado.\n7. Polvilhe com salsa e sirva com pão.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/Shakshuka.jpg"
   },
   {
-    "title": "Pão com Ovo (Roti Canai com Ovo)",
-    "ingredients": "1 folha de pão roti canai ou paratha simples (pode ser congelado),\n1 ovo,\n1 colher de sopa de cebola picada,\nsal e pimenta a gosto,\nóleo ou manteiga para fritar.",
-    "instructions": "1. Descongele o pão se estiver congelado.\n2. Bata o ovo com a cebola, sal e pimenta.\n3. Aqueça um pouco de óleo/manteiga em uma frigideira.\n4. Despeje a mistura de ovo e imediatamente coloque o pão por cima.\n5. Cozinhe até o ovo firmar, depois vire para dourar o outro lado.\n6. Sirva quente com molho de pimenta ou curry.",
+    "title": "Roti de Ovo (Egg Paratha)",
+    "ingredients": "1 pão folha canai ou paratha (congelado serve),\n1 ovo,\n1 colher de sopa de cebola picada,\nsal e pimenta a gosto,\nóleo ou manteiga para fritar.",
+    "instructions": "1. Descongele o pão se estiver congelado.\n2. Bata o ovo com a cebola, sal e pimenta.\n3. Aqueça um pouco de óleo/manteiga em uma frigideira.\n4. Despeje a mistura de ovo e coloque imediatamente o pão por cima.\n5. Cozinhe até o ovo firmar, depois vire para dourar o outro lado.\n6. Sirva quente com molho de pimenta ou curry.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/Roti%20Telur.jpg"
   },
   {
-    "title": "Torrada Doce (French Toast)",
-    "ingredients": "2 fatias de pão,\n1 ovo,\n1/4 xícara de leite,\n1 colher de chá de açúcar,\numa pitada de canela em pó (opcional),\nmanteiga para fritar,\nxarope ou açúcar em pó para servir.",
-    "instructions": "1. Bata o ovo, o leite, o açúcar e a canela.\n2. Mergulhe o pão na mistura, certificando-se de que ambos os lados estejam cobertos.\n3. Derreta a manteiga em uma frigideira em fogo médio.\n4. Frite o pão até ficar dourado dos dois lados.\n5. Sirva quente com xarope ou açúcar em pó.",
+    "title": "Pão Torrado Doce (Rabanada)",
+    "ingredients": "2 fatias de pão,\n1 ovo,\n1/4 xícara de leite,\n1 colher de chá de açúcar,\numa pitada de canela em pó (opcional),\nmanteiga para fritar,\ncalda ou açúcar de confeiteiro para servir.",
+    "instructions": "1. Bata o ovo, o leite, o açúcar e a canela.\n2. Mergulhe o pão na mistura, garantindo que ambos os lados estejam cobertos.\n3. Derreta a manteiga em uma frigideira em fogo médio.\n4. Frite o pão até dourar dos dois lados.\n5. Sirva quente com calda ou açúcar de confeiteiro.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/French%20Toast.jpg"
   },
   {
-    "title": "Tamagoyaki (Omelete Enrolada Japonesa)",
+    "title": "Tamagoyaki (Omelete Japonesa Enrolada)",
     "ingredients": "3 ovos,\n1 colher de sopa de açúcar,\n1 colher de chá de molho de soja,\numa pitada de sal,\nóleo para cozinhar.",
-    "instructions": "1. Bata os ovos com açúcar, molho de soja e sal até ficarem bem combinados.\n2. Aqueça uma frigideira levemente untada com óleo em fogo médio.\n3. Despeje uma pequena quantidade da mistura de ovo e cozinhe até ficar semi-firme.\n4. Enrole o ovo para um lado.\n5. Adicione mais massa, levantando o rolo para que a nova massa flua por baixo.\n6. Quando estiver semi-firme, enrole novamente.\n7. Repita até que toda a massa seja usada.\n8. Corte e sirva quente ou frio.",
+    "instructions": "1. Bata os ovos com o açúcar, molho de soja e sal até ficarem bem misturados.\n2. Aqueça uma frigideira levemente untada com óleo em fogo médio.\n3. Despeje uma pequena quantidade da mistura de ovos e cozinhe até ficar semi-firme.\n4. Enrole o ovo para um lado.\n5. Adicione mais mistura, levantando o rolo para que a nova mistura escorra por baixo.\n6. Quando estiver semi-firme, enrole novamente.\n7. Repita até acabar a mistura.\n8. Corte e sirva quente ou frio.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/Tamagoyaki.jpg"
   },
   {
     "title": "Arroz Frito Simples",
     "ingredients": "2 pratos de arroz branco cozido,\n2 dentes de alho picados,\n1 ovo,\n2 colheres de sopa de molho de soja doce,\n1 colher de chá de molho de ostra (opcional),\nsal e pimenta a gosto,\n2 colheres de sopa de óleo para refogar.",
-    "instructions": "1. Aqueça o óleo e refogue o alho até ficar perfumado.\n2. Adicione o ovo, mexa até cozinhar.\n3. Adicione o arroz e misture bem.\n4. Adicione o molho de soja doce, molho de ostra, sal e pimenta. Mexa até o tempero ser absorvido.\n5. Sirva quente com seus acompanhamentos favoritos.",
+    "instructions": "1. Aqueça o óleo e refogue o alho até perfumar.\n2. Adicione o ovo, mexa até cozinhar.\n3. Adicione o arroz e misture bem.\n4. Adicione o molho de soja doce, molho de ostra, sal e pimenta. Mexa até o tempero ser absorvido.\n5. Sirva quente com suas coberturas favoritas.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/Nasi%20Goreng.jpg"
   },
   {
     "title": "Onigiri (Bolinho de Arroz Japonês)",
-    "ingredients": "2 xícaras de arroz cozido,\n1 colher de chá de sal,\n2 folhas de nori (cortadas no tamanho),\nrecheio (maionese de atum, salmão grelhado ou umeboshi).",
-    "instructions": "1. Misture o sal no arroz quente.\n2. Prepare o recheio.\n3. Coloque o arroz em plástico filme, adicione o recheio e enrole.\n4. Forme um triângulo.\n5. Enrole com nori.\n6. Sirva.",
+    "ingredients": "2 xícaras de arroz cozido,\n1 colher de chá de sal,\n2 folhas de nori (cortadas no tamanho),\nrecheio (atum com maionese, salmão grelhado ou umeboshi).",
+    "instructions": "1. Misture o sal ao arroz quente.\n2. Prepare o recheio.\n3. Pegue o arroz em um filme plástico, adicione o recheio e embrulhe.\n4. Modele em um triângulo.\n5. Embrulhe com nori.\n6. Sirva.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/Onigiri.jpg"
+  },
+  {
+    "title": "Sopa de Legumes com Sobras (Turquia)",
+    "ingredients": "1 batata (em cubos),\n1 cenoura (em cubos),\n5 vagens (picadas),\n1/2 cebola (picada),\n2 dentes de alho (picados),\n1 colher de sopa de extrato de tomate,\n500 ml de caldo de galinha ou água,\n1/2 colher de chá de sal,\n1/4 colher de chá de pimenta-do-reino,\n1 colher de sopa de azeite de oliva.",
+    "instructions": "1. Aqueça o azeite em uma panela, refogue a cebola e o alho até perfumar.\n2. Adicione o extrato de tomate, mexa bem por 1 minuto.\n3. Despeje o caldo, depois adicione a batata, a cenoura e as vagens.\n4. Tempere com sal e pimenta-do-reino.\n5. Ferva em fogo médio até todos os legumes ficarem macios (cerca de 15-20 minutos).\n6. Ajuste o tempero, retire do fogo e sirva quente.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.jpg"
+  },
+  {
+    "title": "Ovos no Vapor com Queijo (Coreia)",
+    "ingredients": "2 ovos,\n100 ml de água,\n1/2 cebolinha (fatiada finamente),\n1/2 colher de chá de sal,\n1/4 colher de chá de óleo de gergelim,\n1 fatia de queijo (cortada em pedaços pequenos).",
+    "instructions": "1. Bata os ovos com a água e o sal até ficarem espumosos.\n2. Coe a mistura de ovos em uma tigela resistente ao calor para uma textura lisa.\n3. Adicione metade da cebolinha e o óleo de gergelim, mexa delicadamente.\n4. Coloque os pedaços de queijo sobre os ovos.\n5. Cozinhe no vapor em um vaporizador pré-aquecido por 10-12 minutos ou até os ovos cozinharem e firmarem.\n6. Decore com o restante da cebolinha e sirva quente.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.jpg"
+  },
+  {
+    "title": "Pão Torrado com Manteiga de Alho (França)",
+    "ingredients": "2 fatias de pão (sobras),\n2 colheres de sopa de manteiga sem sal (temperatura ambiente),\n1 dente de alho (ralado fino),\n1/2 colher de chá de salsa seca (opcional),\n1/4 colher de chá de sal.",
+    "instructions": "1. Misture a manteiga em temperatura ambiente, o alho ralado, a salsa seca e o sal em uma tigela pequena até combinar bem.\n2. Espalhe a manteiga de alho uniformemente nos dois lados do pão.\n3. Aqueça uma frigideira antiaderente (sem óleo) em fogo baixo.\n4. Toste o pão por 2-3 minutos de cada lado até dourar e ficar crocante.\n5. Corte ao meio, sirva quente.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.jpg"
+  },
+  {
+    "title": "Panquecas de Banana com Sobras (América)",
+    "ingredients": "1 banana madura (amassada),\n1 ovo,\n3 colheres de sopa de farinha de trigo,\n1/2 colher de chá de fermento em pó,\n1 colher de chá de mel,\n1/4 colher de chá de canela em pó (opcional),\nóleo para fritar.",
+    "instructions": "1. Em uma tigela, misture a banana amassada com o ovo até combinar bem.\n2. Adicione a farinha, o fermento e a canela. Mexa até combinar (não misture demais).\n3. Aqueça uma frigideira antiaderente com um pouco de óleo em fogo baixo-médio.\n4. Despeje 1 concha de massa, cozinhe até aparecerem bolhas na superfície (cerca de 2 minutos).\n5. Vire a panqueca e cozinhe o outro lado até dourar.\n6. Sirva com um fio de mel por cima.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.jpg"
   }
 ]
