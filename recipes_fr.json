@@ -63,24 +63,24 @@
     "title": "Soupe de Légumes Aux Restes (Turquie)",
     "ingredients": "1 pomme de terre (en dés),\n1 carotte (en dés),\n5 haricots verts (hachés),\n1/2 oignon (haché),\n2 gousses d'ail (hachées),\n1 cuillère à soupe de concentré de tomate,\n500 ml de bouillon de poulet ou d'eau,\n1/2 cuillère à café de sel,\n1/4 cuillère à café de poivre noir,\n1 cuillère à soupe d'huile d'olive.",
     "instructions": "1. Chauffer l'huile d'olive dans une casserole, faire sauter l'oignon et l'ail jusqu'à ce qu'ils soient parfumés.\n2. Ajouter le concentré de tomate, bien remuer pendant 1 minute.\n3. Verser le bouillon, puis ajouter la pomme de terre, la carotte et les haricots verts.\n4. Assaisonner avec du sel et du poivre noir.\n5. Faire bouillir à feu moyen jusqu'à ce que tous les légumes soient tendres (environ 15-20 minutes).\n6. Ajuster l'assaisonnement, retirer du feu et servir chaud.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.jpg"
   },
   {
     "title": "Œufs Vapeur au Fromage (Corée)",
     "ingredients": "2 œufs,\n100 ml d'eau,\n1/2 ciboule (finement tranchée),\n1/2 cuillère à café de sel,\n1/4 cuillère à café d'huile de sésame,\n1 tranche de fromage (coupée en petits morceaux).",
     "instructions": "1. Fouetter les œufs avec l'eau et le sel jusqu'à ce qu'ils soient mousseux.\n2. Filtrer le mélange d'œufs dans un bol résistant à la chaleur pour une texture lisse.\n3. Ajouter la moitié de la ciboule et l'huile de sésame, remuer doucement.\n4. Placer les morceaux de fromage sur le dessus de l'œuf.\n5. Cuire à la vapeur dans un cuiseur préchauffé pendant 10-12 minutes ou jusqu'à ce que l'œuf soit cuit et pris.\n6. Garnir avec le reste de la ciboule et servir chaud.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.jpg"
   },
   {
     "title": "Pain Grillé au Beurre d'Ail (France)",
     "ingredients": "2 tranches de pain restant,\n2 cuillères à soupe de beurre non salé (température ambiante),\n1 gousse d'ail (finement râpée),\n1/2 cuillère à café de persil séché (facultatif),\n1/4 cuillère à café de sel.",
     "instructions": "1. Mélanger le beurre à température ambiante, l'ail râpé, le persil séché et le sel dans un petit bol jusqu'à ce qu'ils soient bien combinés.\n2. Étaler le mélange de beurre d'ail uniformément sur les deux côtés du pain.\n3. Chauffer une poêle antiadhésive (sans huile) à feu doux.\n4. Faire griller le pain pendant 2-3 minutes de chaque côté jusqu'à ce qu'il soit doré et croustillant.\n5. Couper en deux, servir chaud.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.jpg"
   },
   {
     "title": "Pancakes à la Banane Aux Restes (Amérique)",
     "ingredients": "1 banane mûre (écrasée),\n1 œuf,\n3 cuillères à soupe de farine tout usage,\n1/2 cuillère à café de levure chimique,\n1 cuillère à café de miel,\n1/4 cuillère à café de cannelle en poudre (facultatif),\nhuile de cuisson pour la friture.",
     "instructions": "1. Dans un bol, mélanger la banane écrasée avec l'œuf jusqu'à ce qu'ils soient bien combinés.\n2. Ajouter la farine, la levure chimique et la cannelle. Remuer jusqu'à ce que le tout soit combiné (ne pas trop mélanger).\n3. Chauffer une poêle antiadhésive avec un peu d'huile de cuisson à feu doux-moyen.\n4. Verser 1 louche de pâte, cuire jusqu'à ce que des bulles apparaissent à la surface (environ 2 minutes).\n5. Retourner le pancake et cuire l'autre côté jusqu'à ce qu'il soit doré.\n6. Servir avec un filet de miel dessus.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.jpg"
   }
 ]
