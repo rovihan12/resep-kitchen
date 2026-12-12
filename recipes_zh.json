@@ -63,24 +63,24 @@
     "title": "剩菜蔬菜汤 (土耳其)",
     "ingredients": "土豆 1个 (切丁),\n胡萝卜 1根 (切丁),\n四季豆 5根 (切碎),\n洋葱 1/2个 (切碎),\n大蒜 2瓣 (切碎),\n番茄酱 1汤匙,\n鸡汤或水 500毫升,\n盐 1/2茶匙,\n黑胡椒 1/4茶匙,\n橄榄油 1汤匙。",
     "instructions": "1. 在锅中加热橄榄油，炒香洋葱和大蒜。\n2. 加入番茄酱，翻炒1分钟。\n3. 倒入高汤，然后加入土豆、胡萝卜和四季豆。\n4. 用盐和黑胡椒调味。\n5. 用中火煮至所有蔬菜变软（约15-20分钟）。\n6. 调整味道，关火，趁热食用。",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.jpg"
   },
   {
     "title": "芝士蒸蛋 (韩国)",
     "ingredients": "鸡蛋 2个,\n水 100毫升,\n葱花 1/2根,\n盐 1/2茶匙,\n香油 1/4茶匙,\n切片芝士 1片 (切成小块)。",
     "instructions": "1. 将鸡蛋与水、盐打至起泡。\n2. 将蛋液过滤到耐热碗中，以获得顺滑的口感。\n3. 加入一半葱花和香油，轻轻搅拌。\n4. 将芝士片放在蛋液表面。\n5. 放入预热好的蒸锅中蒸10-12分钟，或直到鸡蛋熟透凝固。\n6. 撒上剩余的葱花，趁热食用。",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.jpg"
   },
   {
     "title": "蒜香黄油吐司 (法国)",
     "ingredients": "剩余面包 2片,\n无盐黄油 2汤匙 (室温),\n大蒜 1瓣 (磨碎),\n干欧芹 1/2茶匙 (可选),\n盐 1/4茶匙。",
     "instructions": "1. 在小碗中混合室温黄油、蒜末、干欧芹和盐，搅拌均匀。\n2. 将蒜香黄油均匀地涂在面包的两面。\n3. 用小火加热不粘锅（不放油）。\n4. 将面包每面煎2-3分钟，直到金黄酥脆。\n5. 切成两半，趁热食用。",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.jpg"
   },
   {
     "title": "剩香蕉煎饼 (美国)",
     "ingredients": "熟香蕉 1根 (捣碎),\n鸡蛋 1个,\n中筋面粉 3汤匙,\n泡打粉 1/2茶匙,\n蜂蜜 1茶匙,\n肉桂粉 1/4茶匙 (可选),\n煎饼用油。",
     "instructions": "1. 在碗中，将捣碎的香蕉与鸡蛋混合均匀。\n2. 加入面粉、泡打粉和肉桂粉。搅拌至刚刚混合（不要过度搅拌）。\n3. 在不粘锅中加入少许油，用中小火加热。\n4. 倒入1勺面糊，煎至表面出现气泡（约2分钟）。\n5. 翻面，煎至另一面金黄。\n6. 淋上蜂蜜即可食用。",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.jpg"
   }
 ]
