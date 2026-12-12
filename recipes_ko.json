@@ -63,24 +63,24 @@
     "title": "남은 야채 수프 (터키)",
     "ingredients": "감자 1개 (깍둑 썰기),\n당근 1개 (깍둑 썰기),\n녹색 콩 5개 (잘게 썰기),\n양파 1/2개 (다진 것),\n마늘 2쪽 (다진 것),\n토마토 페이스트 1큰술,\n닭 육수 또는 물 500ml,\n소금 1/2작은술,\n후추 1/4작은술,\n올리브 오일 1큰술.",
     "instructions": "1. 냄비에 올리브 오일을 가열하고 양파와 마늘을 향이 날 때까지 볶습니다.\n2. 토마토 페이스트를 넣고 1분간 잘 섞습니다.\n3. 육수를 붓고 감자, 당근, 녹색 콩을 넣습니다.\n4. 소금과 후추로 간을 맞춥니다.\n5. 모든 야채가 부드러워질 때까지 중불에서 끓입니다 (약 15-20분).\n6. 간을 맞추고 불에서 내려 따뜻하게 서빙합니다.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.jpg"
   },
   {
     "title": "치즈 계란찜 (한국)",
     "ingredients": "계란 2개,\n물 100ml,\n쪽파 1/2대 (송송 썰기),\n소금 1/2작은술,\n참기름 1/4작은술,\n슬라이스 치즈 1장 (작게 자른 것).",
     "instructions": "1. 계란을 물, 소금과 함께 거품이 날 때까지 잘 풀어줍니다.\n2. 부드러운 질감을 위해 계란물을 내열 볼에 거릅니다.\n3. 쪽파 반과 참기름을 넣고 부드럽게 저어줍니다.\n4. 계란 위에 치즈 조각을 올립니다.\n5. 예열된 찜기에 넣고 10-12분간 또는 계란이 익어 굳을 때까지 찝니다.\n6. 남은 쪽파를 뿌리고 따뜻하게 서빙합니다.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.jpg"
   },
   {
     "title": "갈릭 버터 토스트 (프랑스)",
     "ingredients": "남은 식빵 2장,\n무염 버터 2큰술 (실온),\n마늘 1쪽 (곱게 간 것),\n말린 파슬리 1/2작은술 (선택 사항),\n소금 1/4작은술.",
     "instructions": "1. 작은 볼에 실온 버터, 간 마늘, 말린 파슬리, 소금을 넣고 잘 섞습니다.\n2. 갈릭 버터를 빵 양면에 고르게 바릅니다.\n3. 논스틱 팬(기름 없이)을 약불로 가열합니다.\n4. 빵을 각 면 2-3분씩 황금빛이 나고 바삭해질 때까지 굽습니다.\n5. 반으로 자르고 따뜻하게 서빙합니다.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.jpg"
   },
   {
     "title": "남은 바나나 팬케이크 (미국)",
     "ingredients": "익은 바나나 1개 (으깬 것),\n계란 1개,\n중력분 3큰술,\n베이킹 파우더 1/2작은술,\n꿀 1작은술,\n시나몬 가루 1/4작은술 (선택 사항),\n굽기용 기름.",
     "instructions": "1. 볼에 으깬 바나나와 계란을 넣고 잘 섞습니다.\n2. 밀가루, 베이킹 파우더, 시나몬을 넣고 과하게 섞지 않도록 재료가 섞일 정도로만 저어줍니다.\n3. 논스틱 팬에 기름을 조금 두르고 중약불로 가열합니다.\n4. 반죽 한 국자를 붓고 표면에 거품이 생길 때까지 굽습니다 (약 2분).\n5. 팬케이크를 뒤집어 반대편도 노릇해질 때까지 굽습니다.\n6. 꿀을 뿌려 서빙합니다.",
-    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.JPEG"
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.jpg"
   }
 ]
