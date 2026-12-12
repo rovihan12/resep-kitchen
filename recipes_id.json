@@ -1,62 +1,86 @@
 [
   {
     "title": "Pasta Aglio e Olio (Italia)",
-    "ingredients": "200 gram spaghetti atau jenis pasta lain,\n4-5 siung bawang putih (iris tipis),\n4 sendok makan minyak zaitun,\n1/2 sendok teh cabai kering flakes (opsional),\ngaram dan merica hitam secukupnya,\nsejumlah kecil peterseli segar cincang (opsional).",
+    "ingredients": "200 gram spaghetti atau pasta lainnya,\n4-5 siung bawang putih (iris tipis),\n4 sendok makan minyak zaitun,\n1/2 sendok teh cabai kering bubuk (opsional),\ngaram dan merica hitam secukupnya,\nsejumput kecil peterseli segar cincang (opsional).",
     "instructions": "1. Rebus pasta dalam air asin hingga al dente. Sisihkan sekitar 1/2 cangkir air rebusan pasta.\n2. Sambil menunggu pasta matang, panaskan minyak zaitun di wajan besar dengan api sedang-kecil.\n3. Masukkan irisan bawang putih, tumis perlahan hingga harum dan sedikit keemasan. Jangan sampai gosong.\n4. Tambahkan cabai kering flakes (jika pakai), aduk sebentar.\n5. Masukkan pasta yang sudah ditiriskan ke dalam wajan. Aduk rata dengan bumbu.\n6. Tambahkan sedikit air rebusan pasta jika terlalu kering, aduk hingga saus melapisi pasta dengan baik.\n7. Bumbui dengan garam dan merica hitam. Aduk rata.\n8. Sajikan segera dengan taburan peterseli cincang (jika pakai).",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pasta_aglio_e_olio.jpg"
   },
   {
     "title": "Dal Tadka (India)",
-    "ingredients": "1 cangkir lentil kuning (moong dal atau toor dal),\n1 buah bawang bombay ukuran sedang (cincang halus),\n1 buah tomat ukuran sedang (cincang),\n2 siung bawang putih (cincang),\n1 ruas jari jahe (parut atau cincang halus),\n1-2 buah cabai hijau (opsional, belah dua),\n1/2 sendok teh biji jintan,\n1/4 sendok teh kunyit bubuk,\ngaram secukupnya,\n2 sendok makan minyak sayur atau ghee (minyak samin, pastikan halal),\n2-3 cangkir air,\nsejumput daun ketumbar segar (untuk taburan, opsional).",
-    "instructions": "1. Cuci bersih lentil di bawah air mengalir hingga airnya jernih. Rebus lentil dengan 2-3 cangkir air dan sedikit kunyit bubuk hingga empuk dan hancur. Sisihkan.\n2. Dalam wajan terpisah, panaskan minyak sayur atau ghee dengan api sedang.\n3. Masukkan biji jintan, masak hingga harum dan meletup-letup.\n4. Tambahkan bawang bombay cincang, tumis hingga transparan dan harum.\n5. Masukkan jahe dan bawang putih cincang, tumis hingga harum.\n6. Masukkan tomat cincang dan cabai hijau (jika pakai), masak hingga tomat lunak dan hancur.\n7. Tuang bumbu tumisan ini ke dalam lentil yang sudah direbus. Aduk rata.\n8. Masak kembali selama 5-7 menit agar bumbu meresap sempurna. Jika terlalu kental, bisa tambahkan sedikit air panas.\n9. Koreksi rasa dengan garam. Sajikan hangat dengan nasi putih atau roti.",
+    "ingredients": "1 cangkir lentil kuning (moong dal atau toor dal),\n1 buah bawang bombay sedang (cincang halus),\n1 buah tomat sedang (cincang),\n2 siung bawang putih (cincang),\n2,5 cm jahe (parut atau cincang halus),\n1-2 cabai hijau (opsional, belah dua),\n1/2 sendok teh biji jintan,\n1/4 sendok teh bubuk kunyit,\ngaram secukupnya,\n2 sendok makan minyak sayur atau ghee,\n2-3 cangkir air,\nsejumput daun ketumbar segar (untuk hiasan, opsional).",
+    "instructions": "1. Cuci lentil hingga bersih. Rebus lentil dengan 2-3 cangkir air dan sedikit bubuk kunyit hingga lunak dan hancur. Sisihkan.\n2. Di wajan terpisah, panaskan minyak sayur atau ghee dengan api sedang.\n3. Masukkan biji jintan, masak hingga harum dan berbunyi letupan.\n4. Masukkan bawang bombay cincang, tumis hingga transparan dan harum.\n5. Masukkan jahe dan bawang putih cincang, tumis sebentar hingga harum.\n6. Masukkan tomat cincang dan cabai hijau (jika pakai), masak hingga tomat lunak dan hancur.\n7. Tuang bumbu tumis ini ke dalam lentil yang sudah direbus. Aduk rata.\n8. Masak kembali selama 5-7 menit agar bumbu meresap sempurna. Jika terlalu kental, tambahkan sedikit air panas.\n9. Koreksi rasa dengan garam. Sajikan hangat dengan nasi putih atau roti.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/dal_tadka.jpg"
   },
   {
-    "title": "Quesadillas Keju (Meksiko)",
-    "ingredients": "2 lembar tortilla gandum (ukuran sedang),\n1 cangkir keju parut (cheddar, mozzarella, atau campuran, pastikan keju halal),\n1 sendok teh minyak sayur atau sedikit mentega.",
-    "instructions": "1. Panaskan wajan datar atau teflon anti lengket dengan api sedang.\n2. Olesi sedikit minyak atau mentega pada wajan.\n3. Letakkan satu lembar tortilla di wajan.\n4. Taburi keju parut secara merata di atas seluruh permukaan tortilla.\n5. Letakkan lembar tortilla kedua di atas keju, atau lipat tortilla pertama menjadi setengah lingkaran jika menggunakan satu lembar.\n6. Masak selama 2-3 menit per sisi, atau hingga keju meleleh dan tortilla berwarna keemasan dan renyah. Jika melipat, balik dan masak sisi satunya.\n7. Angkat dari wajan, potong menjadi beberapa bagian (misalnya segitiga).\n8. Sajikan selagi hangat, bisa dengan saus salsa atau guacamole jika suka.",
+    "title": "Quesadilla Keju (Meksiko)",
+    "ingredients": "2 tortilla gandum ukuran sedang,\n1 cangkir keju parut,\n1 sendok teh minyak sayur atau sedikit mentega.",
+    "instructions": "1. Panaskan wajan datar atau wajan anti lengket dengan api sedang.\n2. Olesi wajan sedikit dengan minyak atau mentega.\n3. Letakkan satu tortilla di wajan.\n4. Taburi keju parut secara merata ke seluruh permukaan tortilla.\n5. Letakkan tortilla kedua di atas keju, atau lipat tortilla pertama menjadi dua jika hanya memakai satu tortilla.\n6. Masak selama 2-3 menit per sisi, atau hingga keju meleleh dan tortilla berwarna kecokelatan dan renyah. Jika dilipat, balik dan masak sisi lainnya.\n7. Angkat dari wajan, potong menjadi beberapa bagian (misalnya segitiga).\n8. Sajikan hangat, opsional dengan salsa atau guacamole.",
     "imageUrl":"https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/quesadillas_keju.jpg"
   },
   {
     "title": "Sup Tomat Sederhana (Eropa)",
-    "ingredients": "500 gram tomat segar (potong dadu) atau 1 kaleng tomat potong dadu (sekitar 400g),\n1 buah bawang bombay ukuran sedang (cincang),\n2 siung bawang putih (cincang halus),\n2 cangkir kaldu sayuran (pastikan halal),\n2 sendok makan minyak zaitun,\n1 sendok teh gula (untuk menyeimbangkan rasa asam tomat),\ngaram dan lada hitam secukupnya,\ndaun basil segar untuk hiasan (opsional).",
-    "instructions": "1. Panaskan minyak zaitun di panci sedang dengan api sedang.\n2. Masukkan bawang bombay cincang, tumis hingga layu dan transparan, sekitar 5-7 menit.\n3. Tambahkan bawang putih cincang, tumis sebentar hingga harum (sekitar 1 menit), jangan sampai gosong.\n4. Masukkan tomat potong dadu (segar atau kalengan) ke dalam panci. Aduk rata.\n5. Tuangkan kaldu sayuran. Tambahkan gula, garam, dan lada hitam.\n6. Didihkan, lalu kecilkan api dan biarkan mendidih perlahan selama 15-20 menit agar semua rasa menyatu.\n7. Jika ingin sup lebih halus, blender sup menggunakan blender tangan atau blender biasa hingga mencapai konsistensi yang diinginkan. Saring jika tidak ingin ada biji atau kulit tomat.\n8. Sajikan sup tomat hangat dengan taburan daun basil segar (jika pakai) atau roti panggang.",
+    "ingredients": "500 gram tomat segar (potong dadu) atau 1 kaleng tomat potong dadu (sekitar 400g),\n1 buah bawang bombay sedang (cincang),\n2 siung bawang putih (cincang halus),\n2 cangkir kaldu sayur,\n2 sendok makan minyak zaitun,\n1 sendok teh gula (untuk menyeimbangkan rasa asam tomat),\ngaram dan merica hitam secukupnya,\ndaun kemangi segar untuk hiasan (opsional).",
+    "instructions": "1. Panaskan minyak zaitun dalam panci sedang dengan api sedang.\n2. Masukkan bawang bombay cincang, tumis hingga lunak dan transparan, sekitar 5-7 menit.\n3. Masukkan bawang putih cincang halus, tumis sebentar hingga harum (sekitar 1 menit), jangan sampai gosong.\n4. Masukkan tomat potong dadu (segar atau kalengan) ke dalam panci. Aduk rata.\n5. Tuang kaldu sayur. Tambahkan gula, garam, dan merica hitam.\n6. Didihkan, lalu kecilkan api dan masak perlahan selama 15-20 menit agar semua rasa menyatu.\n7. Jika ingin sup yang lebih halus, blender sup menggunakan blender celup atau blender biasa hingga mencapai kekentalan yang diinginkan. Saring jika tidak ingin ada biji atau kulit tomat.\n8. Sajikan sup tomat hangat dengan taburan daun kemangi segar (jika pakai) atau roti panggang.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_tomat.jpg"
   },
   {
-    "title": "Shakshuka (Telur Ceplok ala Timur Tengah)",
-    "ingredients": "2 butir telur,\n1 sendok makan minyak zaitun,\n1/2 buah bawang bombai cincang,\n1 siung bawang putih cincang,\n1/2 buah paprika cincang,\n2 buah tomat cincang (atau 1/2 cangkir tomat kalengan),\ngaram dan lada secukupnya,\nsejumput paprika bubuk atau jinten (opsional),\ndaun peterseli segar (opsional).",
-    "instructions": "1. Panaskan minyak zaitun di wajan dengan api sedang.\n2. Tumis bawang bombai dan bawang putih hingga lunak.\n3. Tambahkan paprika, masak hingga empuk.\n4. Masukkan tomat, paprika/jinten, garam, dan lada. Masak selama 5–7 menit.\n5. Buat cekungan kecil dan pecahkan telur ke dalamnya.\n6. Tutup dan masak hingga telur matang sesuai selera.\n7. Taburi daun peterseli dan sajikan dengan roti.",
+    "title": "Shakshuka (Telur Rebus Timur Tengah)",
+    "ingredients": "2 butir telur,\n1 sendok makan minyak zaitun,\n1/2 buah bawang bombay cincang,\n1 siung bawang putih cincang,\n1/2 buah paprika cincang,\n2 buah tomat cincang (atau 1/2 cangkir tomat kalengan),\ngaram dan merica secukupnya,\nsejumput bubuk paprika atau jintan (opsional),\npeterseli segar (opsional).",
+    "instructions": "1. Panaskan minyak zaitun di wajan dengan api sedang.\n2. Tumis bawang bombay dan bawang putih hingga lunak.\n3. Masukkan paprika, masak hingga lunak.\n4. Masukkan tomat, paprika/jintan, garam, dan merica. Masak selama 5–7 menit.\n5. Buat cekungan kecil dan pecahkan telur ke dalamnya.\n6. Tutup dan masak hingga telur matang sesuai selera.\n7. Taburi peterseli dan sajikan dengan roti.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/Shakshuka.jpg"
   },
   {
-    "title": "Roti Telur (Roti Canai Telur)",
-    "ingredients": "1 lembar roti canai atau paratha polos (boleh pakai beku),\n1 butir telur,\n1 sendok makan bawang cincang,\ngaram dan lada secukupnya,\nminyak atau mentega untuk menggoreng.",
-    "instructions": "1. Cairkan roti jika beku.\n2. Kocok telur dengan bawang, garam, dan lada.\n3. Panaskan sedikit minyak/mentega di wajan.\n4. Tuangkan campuran telur dan langsung letakkan roti di atasnya.\n5. Masak hingga telur matang, lalu balik agar sisi lain garing.\n6. Sajikan hangat dengan saus sambal atau kari.",
+    "title": "Roti Telur (Egg Paratha)",
+    "ingredients": "1 lembar roti canai atau paratha polos (beku juga boleh),\n1 butir telur,\n1 sendok makan bawang bombay cincang,\ngaram dan merica secukupnya,\nminyak atau mentega untuk menggoreng.",
+    "instructions": "1. Cairkan roti jika beku.\n2. Kocok telur dengan bawang bombay, garam, dan merica.\n3. Panaskan sedikit minyak/mentega di wajan.\n4. Tuang campuran telur dan segera letakkan roti di atasnya.\n5. Masak hingga telur matang, lalu balik untuk membuat sisi lainnya renyah.\n6. Sajikan hangat dengan saus cabai atau kari.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/Roti%20Telur.jpg"
   },
   {
     "title": "Roti Panggang Manis (French Toast)",
-    "ingredients": "2 lembar roti,\n1 butir telur,\n1/4 cangkir susu,\n1 sendok teh gula,\nsejumput kayu manis bubuk (opsional),\nmentega untuk menggoreng,\nsirup atau gula halus untuk penyajian.",
-    "instructions": "1. Kocok telur, susu, gula, dan kayu manis.\n2. Celupkan roti ke dalam adonan, pastikan kedua sisi terlapisi.\n3. Lelehkan mentega di atas wajan dengan api sedang.\n4. Goreng roti hingga berwarna keemasan di kedua sisi.\n5. Sajikan hangat dengan sirup atau gula halus.",
+    "ingredients": "2 lembar roti tawar,\n1 butir telur,\n1/4 cangkir susu,\n1 sendok teh gula,\nsejumput bubuk kayu manis (opsional),\nmentega untuk menggoreng,\nsirup atau gula bubuk untuk penyajian.",
+    "instructions": "1. Kocok telur, susu, gula, dan kayu manis.\n2. Celupkan roti ke dalam campuran, pastikan kedua sisi terlapisi.\n3. Lelehkan mentega di wajan dengan api sedang.\n4. Goreng roti hingga kecokelatan di kedua sisi.\n5. Sajikan hangat dengan sirup atau gula bubuk.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/French%20Toast.jpg"
   },
   {
     "title": "Tamagoyaki (Telur Gulung Jepang)",
     "ingredients": "3 butir telur,\n1 sendok makan gula,\n1 sendok teh kecap asin,\nsejumput garam,\nminyak untuk memasak.",
-    "instructions": "1. Kocok telur bersama gula, kecap asin, dan garam hingga rata.\n2. Panaskan wajan yang diolesi sedikit minyak dengan api sedang.\n3. Tuang sedikit adonan telur dan masak hingga setengah matang.\n4. Gulung telur ke satu sisi.\n5. Tambahkan adonan lagi, angkat gulungan agar adonan baru bisa mengalir ke bawah.\n6. Saat setengah matang, gulung kembali.\n7. Ulangi hingga adonan habis.\n8. Potong dan sajikan hangat atau dingin.",
+    "instructions": "1. Kocok telur dengan gula, kecap asin, dan garam hingga tercampur rata.\n2. Panaskan wajan yang diolesi sedikit minyak dengan api sedang.\n3. Tuang sedikit campuran telur dan masak hingga setengah matang.\n4. Gulung telur ke satu sisi.\n5. Tambahkan lebih banyak adonan, angkat gulungan agar adonan baru mengalir di bawahnya.\n6. Saat setengah matang, gulung lagi.\n7. Ulangi hingga semua adonan habis.\n8. Potong dan sajikan hangat atau dingin.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/refs/heads/main/Tamagoyaki.jpg"
   },
   {
     "title": "Nasi Goreng Sederhana",
-    "ingredients": "2 piring nasi putih matang,\n2 siung bawang putih cincang,\n1 butir telur,\n2 sendok makan kecap manis,\n1 sendok teh saus tiram (opsional),\ngaram dan lada secukupnya,\n2 sendok makan minyak untuk menumis.",
-    "instructions": "1. Panaskan minyak dan tumis bawang putih hingga harum.\n2. Masukkan telur, orak-arik hingga matang.\n3. Tambahkan nasi dan aduk rata.\n4. Tambahkan kecap manis, saus tiram, garam, dan lada. Aduk hingga bumbu meresap.\n5. Sajikan hangat dengan topping favorit.",
+    "ingredients": "2 piring nasi putih matang,\n2 siung bawang putih cincang,\n1 butir telur,\n2 sendok makan kecap manis,\n1 sendok teh saus tiram (opsional),\ngaram dan merica secukupnya,\n2 sendok makan minyak untuk menumis.",
+    "instructions": "1. Panaskan minyak dan tumis bawang putih hingga harum.\n2. Masukkan telur, orak-arik hingga matang.\n3. Masukkan nasi dan aduk rata.\n4. Tambahkan kecap manis, saus tiram, garam, dan merica. Aduk hingga bumbu meresap.\n5. Sajikan hangat dengan topping favorit Anda.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/Nasi%20Goreng.jpg"
   },
   {
-    "title": "Onigiri (Nasi Kepal Jepang)",
-    "ingredients": "2 cangkir nasi matang,\n1 sendok teh garam,\n2 lembar nori (dipotong sesuai ukuran),\nisian (tuna mayo, salmon panggang, atau umeboshi).",
-    "instructions": "1. Campurkan garam ke dalam nasi hangat.\n2. Siapkan isian.\n3. Ambil nasi di atas plastik wrap, beri isian, lalu bungkus.\n4. Bentuk menjadi segitiga.\n5. Bungkus dengan nori.\n6. Sajikan.",
+    "title": "Onigiri (Bola Nasi Jepang)",
+    "ingredients": "2 cangkir nasi matang,\n1 sendok teh garam,\n2 lembar nori (potong sesuai ukuran),\nisian (tuna mayones, salmon panggang, atau umeboshi).",
+    "instructions": "1. Campurkan garam ke dalam nasi hangat.\n2. Siapkan isian.\n3. Ambil nasi di atas plastik wrap, tambahkan isian, lalu bungkus.\n4. Bentuk menjadi segitiga.\n5. Bungkus dengan nori.\n6. Sajikan.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/Onigiri.jpg"
+  },
+  {
+    "title": "Sup Sayur Sisa (Turki)",
+    "ingredients": "1 buah kentang (potong dadu),\n1 buah wortel (potong dadu),\n5 batang buncis (potong kecil),\n1/2 buah bawang bombay (cincang),\n2 siung bawang putih (cincang),\n1 sendok makan saus tomat,\n500 ml air kaldu ayam atau air biasa,\n1/2 sendok teh garam,\n1/4 sendok teh lada hitam,\n1 sendok makan minyak zaitun.",
+    "instructions": "1. Panaskan minyak zaitun dalam panci, tumis bawang bombay dan bawang putih hingga harum.\n2. Masukkan saus tomat, aduk rata selama 1 menit.\n3. Tuangkan air kaldu, lalu masukkan kentang, wortel, dan buncis.\n4. Bumbui dengan garam dan lada hitam.\n5. Rebus dengan api sedang hingga semua sayuran empuk (sekitar 15-20 menit).\n6. Koreksi rasa, angkat, dan sajikan hangat.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.jpg"
+  },
+  {
+    "title": "Telur Kukus Keju (Korea)",
+    "ingredients": "2 butir telur ayam,\n100 ml air,\n1/2 batang daun bawang (iris tipis),\n1/2 sendok teh garam,\n1/4 sendok teh minyak wijen,\n1 lembar keju slice (potong kecil-kecil).",
+    "instructions": "1. Kocok lepas telur bersama air dan garam hingga berbusa.\n2. Saring campuran telur ke dalam mangkuk tahan panas agar hasilnya halus.\n3. Tambahkan setengah bagian daun bawang dan minyak wijen, aduk perlahan.\n4. Letakkan potongan keju di atas permukaan telur.\n5. Kukus dalam panci yang sudah dipanaskan selama 10-12 menit atau hingga telur matang dan padat.\n6. Taburi sisa daun bawang di atasnya, sajikan hangat.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.jpg"
+  },
+  {
+    "title": "Roti Panggang Mentega Bawang (Prancis)",
+    "ingredients": "2 lembar roti tawar sisa,\n2 sendok makan mentega tawar (suhu ruang),\n1 siung bawang putih (parut halus),\n1/2 sendok teh parsley kering (opsional),\n1/4 sendok teh garam.",
+    "instructions": "1. Campur mentega suhu ruang, bawang putih parut, parsley kering, dan garam dalam mangkuk kecil hingga rata.\n2. Oleskan campuran mentega bawang secara merata pada kedua sisi roti tawar.\n3. Panaskan wajan anti lengket (tanpa minyak) dengan api kecil.\n4. Panggang roti selama 2-3 menit per sisi hingga berwarna kecokelatan dan renyah.\n5. Potong menjadi dua bagian, sajikan selagi hangat.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.jpg"
+  },
+  {
+    "title": "Pancake Pisang Sisa (Amerika)",
+    "ingredients": "1 buah pisang matang (haluskan),\n1 butir telur ayam,\n3 sendok makan tepung terigu serbaguna,\n1/2 sendok teh baking powder,\n1 sendok teh madu,\n1/4 sendok teh kayu manis bubuk (opsional),\nminyak goreng secukupnya untuk memanggang.",
+    "instructions": "1. Dalam mangkuk, campurkan pisang yang sudah dihaluskan dengan telur hingga rata.\n2. Masukkan tepung terigu, baking powder, dan kayu manis bubuk. Aduk hingga adonan tercampur (jangan terlalu lama mengaduk).\n3. Panaskan wajan anti lengket dengan sedikit minyak goreng di api kecil-sedang.\n4. Tuang 1 sendok sayur adonan, masak hingga muncul gelembung di permukaan (sekitar 2 menit).\n5. Balik pancake dan masak sisi lainnya hingga kecokelatan.\n6. Sajikan dengan tuahan madu di atasnya.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.jpg"
   }
 ]
