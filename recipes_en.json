@@ -58,5 +58,29 @@
     "ingredients": "2 cups cooked rice,\n1 teaspoon salt,\n2 sheets nori (cut to size),\nfilling (tuna mayo, grilled salmon, or umeboshi).",
     "instructions": "1. Mix salt into warm rice.\n2. Prepare filling.\n3. Take rice on a plastic wrap, add filling, then wrap.\n4. Form into a triangle.\n5. Wrap with nori.\n6. Serve.",
     "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/Onigiri.jpg"
+  },
+  {
+    "title": "Leftover Vegetable Soup (Turkey)",
+    "ingredients": "1 potato (diced),\n1 carrot (diced),\n5 green beans (chopped),\n1/2 onion (chopped),\n2 cloves garlic (minced),\n1 tablespoon tomato paste,\n500 ml chicken broth or water,\n1/2 teaspoon salt,\n1/4 teaspoon black pepper,\n1 tablespoon olive oil.",
+    "instructions": "1. Heat olive oil in a pot, sauté onion and garlic until fragrant.\n2. Add tomato paste, stir well for 1 minute.\n3. Pour in the broth, then add potato, carrot, and green beans.\n4. Season with salt and black pepper.\n5. Boil over medium heat until all vegetables are tender (about 15-20 minutes).\n6. Adjust seasoning, remove from heat, and serve warm.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/sup_sayur_sisa.jpg"
+  },
+  {
+    "title": "Steamed Egg with Cheese (Korea)",
+    "ingredients": "2 eggs,\n100 ml water,\n1/2 green onion (thinly sliced),\n1/2 teaspoon salt,\n1/4 teaspoon sesame oil,\n1 slice of cheese (cut into small pieces).",
+    "instructions": "1. Whisk eggs with water and salt until frothy.\n2. Strain the egg mixture into a heatproof bowl for a smooth texture.\n3. Add half of the green onion and sesame oil, stir gently.\n4. Place the cheese pieces on top of the egg.\n5. Steam in a preheated steamer for 10-12 minutes or until the egg is cooked and set.\n6. Garnish with the remaining green onion and serve warm.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/telur_kukus_keju.jpg"
+  },
+  {
+    "title": "Garlic Butter Toast (France)",
+    "ingredients": "2 slices of leftover bread,\n2 tablespoons unsalted butter (room temperature),\n1 clove garlic (finely grated),\n1/2 teaspoon dried parsley (optional),\n1/4 teaspoon salt.",
+    "instructions": "1. Mix the room temperature butter, grated garlic, dried parsley, and salt in a small bowl until well combined.\n2. Spread the garlic butter mixture evenly on both sides of the bread.\n3. Heat a non-stick pan (without oil) over low heat.\n4. Toast the bread for 2-3 minutes per side until golden brown and crispy.\n5. Cut in half, serve warm.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/roti_bawang.jpg"
+  },
+  {
+    "title": "Leftover Banana Pancakes (America)",
+    "ingredients": "1 ripe banana (mashed),\n1 egg,\n3 tablespoons all-purpose flour,\n1/2 teaspoon baking powder,\n1 teaspoon honey,\n1/4 teaspoon cinnamon powder (optional),\ncooking oil for frying.",
+    "instructions": "1. In a bowl, mix the mashed banana with the egg until well combined.\n2. Add the flour, baking powder, and cinnamon. Stir until just combined (do not overmix).\n3. Heat a non-stick pan with a little cooking oil over low-medium heat.\n4. Pour 1 ladle of batter, cook until bubbles appear on the surface (about 2 minutes).\n5. Flip the pancake and cook the other side until golden brown.\n6. Serve with a drizzle of honey on top.",
+    "imageUrl": "https://raw.githubusercontent.com/rovihan12/resep-kitchen/main/pancake_pisang.jpg"
   }
 ]
